@@ -8,7 +8,7 @@
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-builder.zidane33.workers.dev/svg/contributions?user=MR-MaLeK-12&amp;color=ff7a59&amp;color2=ffd166&amp;bg=17110f&amp;width=880&amp;period=year&amp;animate=true&amp;badgeH=28&amp;total=true&amp;character=pacman&amp;speed=1"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-builder.zidane33.workers.dev/svg/contributions?user=MR-MaLeK-12&amp;color=ff7a59&amp;color2=ffd166&amp;bg=ffffff&amp;width=880&amp;period=year&amp;animate=true&amp;badgeH=28&amp;total=true&amp;character=pacman&amp;speed=1"><img src="https://github-readme-builder.zidane33.workers.dev/svg/contributions?user=MR-MaLeK-12&amp;color=ff7a59&amp;color2=ffd166&amp;bg=17110f&amp;width=880&amp;period=year&amp;animate=true&amp;badgeH=28&amp;total=true&amp;character=pacman&amp;speed=1" alt="بكسلز MR-MaLeK-87" width="880" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-builder.zidane33.workers.dev/svg/contributions?user=MR-MaLeK-87&amp;color=ff7a59&amp;color2=ffd166&amp;bg=17110f&amp;width=880&amp;period=year&amp;animate=true&amp;badgeH=28&amp;total=true&amp;character=pacman&amp;speed=1"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-builder.zidane33.workers.dev/svg/contributions?user=MR-MaLeK-87&amp;color=ff7a59&amp;color2=ffd166&amp;bg=ffffff&amp;width=880&amp;period=year&amp;animate=true&amp;badgeH=28&amp;total=true&amp;character=pacman&amp;speed=1"><img src="https://github-readme-builder.zidane33.workers.dev/svg/contributions?user=MR-MaLeK-87&amp;color=ff7a59&amp;color2=ffd166&amp;bg=17110f&amp;width=880&amp;period=year&amp;animate=true&amp;badgeH=28&amp;total=true&amp;character=pacman&amp;speed=1" alt="بكسلز MR-MaLeK-87" width="880" /></picture>
 
 </div>
 
@@ -20,7 +20,7 @@
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-builder.zidane33.workers.dev/svg/pet?user=MR-MaLeK-12&amp;color=ff7a59&amp;color2=ffd166&amp;width=520&amp;animate=true&amp;bg=17110f"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-builder.zidane33.workers.dev/svg/pet?user=MR-MaLeK-12&amp;color=ff7a59&amp;color2=ffd166&amp;width=520&amp;animate=true&amp;bg=ffffff"><img src="https://github-readme-builder.zidane33.workers.dev/svg/pet?user=MR-MaLeK-12&amp;color=ff7a59&amp;color2=ffd166&amp;width=520&amp;animate=true&amp;bg=17110f" alt="Streak flame" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-builder.zidane33.workers.dev/svg/pet?user=MR-MaLeK-87&amp;color=ff7a59&amp;color2=ffd166&amp;width=520&amp;animate=true&amp;bg=17110f"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-builder.zidane33.workers.dev/svg/pet?user=MR-MaLeK-87&amp;color=ff7a59&amp;color2=ffd166&amp;width=520&amp;animate=true&amp;bg=ffffff"><img src="https://github-readme-builder.zidane33.workers.dev/svg/pet?user=MR-MaLeK-87&amp;color=ff7a59&amp;color2=ffd166&amp;width=520&amp;animate=true&amp;bg=17110f" alt="Streak flame" /></picture>
 
 </div>
 
