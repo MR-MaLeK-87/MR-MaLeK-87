@@ -24,7 +24,8 @@
 
 <div align="center">
 
-<a href="https://github.com/MR-MaLeK-12"><img src="https://github-readme-builder.zidane33.workers.dev/svg/badge?label=GitHub&color=181717&style=soft&h=28&logo=github" alt="GitHub" height="28" hspace="4" vspace="4" /></a>
+<a href="https://github.com/MR-MaLeK-87
+  "><img src="https://github-readme-builder.zidane33.workers.dev/svg/badge?label=GitHub&color=181717&style=soft&h=28&logo=github" alt="GitHub" height="28" hspace="4" vspace="4" /></a>
 <a href="https://discord.com/users/631444804634673152"><img src="https://github-readme-builder.zidane33.workers.dev/svg/badge?label=Discord&color=5865F2&style=soft&h=28&logo=discord" alt="Discord" height="28" hspace="4" vspace="4" /></a>
 <a href="https://x.com/MR_MaLeK_87"><img src="https://github-readme-builder.zidane33.workers.dev/svg/badge?label=X&color=000000&style=soft&h=28&logo=x" alt="X" height="28" hspace="4" vspace="4" /></a>
 
